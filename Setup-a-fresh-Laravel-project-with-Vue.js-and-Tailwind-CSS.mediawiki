@@ -1,0 +1,47 @@
+create the project :
+    terminal command : cd projectDirectory
+    terminal command : composer create-project laravel/laravel laravel-vue-survey
+
+create the database with phpMyAdmin :
+    database name : laravel_survey
+    database encoding : utf8mb4_unicode_ci
+
+start the application :
+    terminal command : cd projectFolder 
+    terminal command : php artisan serve
+    with a browser enter this url 127.0.0.1:8000
+
+setup database connection :
+    open the .env file
+    database name : laravel_survey
+    database user : root
+    terminal command : cd projectFolder
+    terminal command : php artisan migrate
+
+setup .editorconfig file (add these line in the file): 
+    [*.{js,css,less,scss,vue}]
+    indent_size = 2
+
+setup Vuejs project 
+    terminal command : cd projectFolder
+    terminal command : npm init vite vue
+    select vue
+    select vue
+    terminal command : cd projectFolder/vue
+    terminal command : npm install
+    terminal command : npm run dev
+    with a browser enter this url 127.0.0.1:3000
+    terminal command : ctrl-c
+    terminal command : npm install -S vuex@next
+
+
+
+
+
+
+    
+
+
+
+    
+
