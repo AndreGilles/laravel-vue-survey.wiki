@@ -65,6 +65,10 @@ Install Tailwind CSS (src https://tailwindcss.com/docs/installation) :
     terminal command : npm install @headlessui/vue @heroicons/vue @tailwindcss/forms -S
     write "require('@tailwindcss/forms')" into the plugin array in the tailwind.config.js
 
+Setup Vue router
+    terminal command : cd projectFolder/vue
+    terminal command : npm install -S vue-router@next
+    create index.js inside projectFolder/vue/src/router
     
 
     
