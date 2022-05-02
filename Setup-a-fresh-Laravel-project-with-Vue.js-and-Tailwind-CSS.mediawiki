@@ -69,8 +69,3 @@ Setup Vue router
     terminal command : cd projectFolder/vue
     terminal command : npm install -S vue-router@next
     create index.js inside projectFolder/vue/src/router
-    
-
-    
-
-
